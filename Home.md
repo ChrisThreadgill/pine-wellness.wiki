@@ -6,3 +6,5 @@ Welcome to the pine-wellness wiki!
 [Wireframes](./Wireframes)
 
 [Database Schema](./Database-Schema)
+
+[User Stories](./User-Stories)
